@@ -10,7 +10,7 @@ The simplest and easiest way to get things up and running with anaconda python i
 
 It should be that simple.
 
-If you run across workers not being able to find the pandas module, add the following to spark-env.sh...
+If you run across workers not being able to find the pandas module "_ImportError: 'No module named pandas'_", add the following to spark-env.sh...
 
     # PythonPath for PySark Workers
     export PYTHONPATH="/opt/anaconda/lib/python2.7:/opt/anaconda/lib/python2.7/site-packages"

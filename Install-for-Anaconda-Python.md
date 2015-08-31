@@ -15,4 +15,14 @@ If you run across workers not being able to find the pandas module, add the foll
     # PythonPath for PySark Workers
     export PYTHONPATH="/opt/anaconda/lib/python2.7:/opt/anaconda/lib/python2.7/site-packages"
 
+I also updates Anaconda's ipython to the latest, and that handled other errors relating to _hashlib.so missing a "openssl..." method.
+
+    File "/opt/anaconda/lib/python2.7/hashlib.py", line 138, in <module> _hashlib.openssl_md_meth_names)
+    AttributeError: 'module' object has no attribute 'openssl_md_meth_names'
+
+Here is the command that I used to update ipython modules in Anaconda...
+
+    ./bin/conda install -y ipython ipython-notebook ipython-qtconsole ipython_genutils
+
+
 
